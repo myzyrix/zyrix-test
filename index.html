@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="zyrix-build" content="7fb66581dfb6"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-P6WLDBXAu77CxulibR5DkIhfP8Hg343og3LqLY1f/0w=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://bdmefujjlctpjqqvjlyu.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="zyrix-build" content="66184e51b9a5"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-oErboS3BYhLQymieLC+aACxwWlwkztUGeOeVm4gTcKY=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://bdmefujjlctpjqqvjlyu.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
 <style>[hidden]{display:none!important}html{color-scheme:dark;background:#070b14}body{margin:0}img{max-width:100%}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1876,7 +1876,28 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       }
     } catch (e) {}
   })();
+  var PASS_MARK = 2;
+  function caseIdOf(i) { return String(CASES[i].title).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
+  function hasQuiz(i) { return !!(CASES[i] && (CASES[i].quiz || QUIZ[i])); }
+  function recordAttempt(ci, score, max) {
+    var ss = readSession(); if (!ss || !ss.at) return;
+    coCall({ action: 'record_attempt', case_id: caseIdOf(ci), score: score, max_score: max }).then(function (r) {
+      if (!r.ok || !r.j || r.j.error) return;
+      if (r.j.passed) done[ci] = true;
+      updateProgress();
+      if (r.j.certificate) $('#prog').textContent += ' · Certificate ' + r.j.certificate;
+    });
+  }
+  function loadMyProgress() {
+    coCall({ action: 'my_progress' }).then(function (r) {
+      if (!r.ok || !r.j || !Array.isArray(r.j.passed)) return;
+      var got = {}; r.j.passed.forEach(function (id) { got[id] = true; });
+      for (var i = 0; i < CASES.length; i++) { if (got[caseIdOf(i)]) done[i] = true; }
+      updateProgress();
+    });
+  }
   function enter(name) {
+    loadMyProgress();
     $('#err').textContent = ''; $('#f-pass').value = '';
     $('#who').textContent = name;
     $('#st-n').textContent = CASES.length; $('#st-g').textContent = CATS.length;
@@ -2086,7 +2107,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     });
     if (step === 0) stepStory(el, C);
     else if (step === 1) { if (C.quick) stepQuick(el, C); else stepWatch(el, C); }
-    else { done[cur] = true; updateProgress(); stepStop(el, C); }
+    else { if (!hasQuiz(cur)) done[cur] = true; updateProgress(); stepStop(el, C); }
   }
 
   function stepStory(el, C) {
@@ -3463,6 +3484,8 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     }
     function finish() {
       logEv('quiz_done', ci, score);
+      if (score >= Math.min(PASS_MARK, Q.length)) done[ci] = true;
+      recordAttempt(ci, score, Q.length);
       if ((SCORES[ci] || 0) < score) { SCORES[ci] = score; try { localStorage.setItem('zyrix.scores', JSON.stringify(SCORES)); } catch (e) {} }
       updateProgress();
       var stars = '★'.repeat(score) + '☆'.repeat(Q.length - score), msg = score === Q.length ? 'Perfect score! You earned the gold star.' : score >= 2 ? 'Good job. You got ' + score + ' out of ' + Q.length + '.' : 'You got ' + score + ' out of ' + Q.length + '. No stress, this is how you learn. Watch the story again and try once more.';
