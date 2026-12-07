@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="zyrix-build" content="d4f9528d660e"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-OzIb+OBeMzCw+carTDYDCRnKc7WQrJj9IDLBWQc0dg8=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://bdmefujjlctpjqqvjlyu.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="zyrix-build" content="732a1d950df0"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-4fuOtgqVmwHKSXe3WrNJqL9niWVE9gSMzAvBrYyS51Y=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://bdmefujjlctpjqqvjlyu.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
 <style>[hidden]{display:none!important}html{color-scheme:dark;background:#070b14}body{margin:0}img{max-width:100%}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1902,8 +1902,8 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     coCall({ action: 'record_attempt', case_id: caseIdOf(ci), score: score, max_score: max }).then(function (r) {
       if (!r.ok || !r.j || r.j.error) { if (onFail) onFail(); return; }
       if (r.j.passed) done[ci] = true;
+      if (r.j.certificate) window.MY_CERT = Object.assign(window.MY_CERT || {}, { code: r.j.certificate });
       updateProgress();
-      if (r.j.certificate) $('#prog').textContent += ' · Certificate ' + r.j.certificate;
     });
   }
   function backgroundPicture() {
@@ -2012,7 +2012,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       }
       if (changed) { try { localStorage.setItem('zyrix.scores', JSON.stringify(SCORES)); } catch (e) {} }
       window.MY_CERT = { code: r.j.certificate || '', name: r.j.name || '', company: r.j.company || '', total: r.j.total_cases || TOTAL_CASES };
-      showMyCertButton(!!r.j.certificate);
+      showMyCertButton(false);
       updateProgress();
     });
   }
@@ -2163,6 +2163,24 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     return h;
   }
 
+  /* Finish on the last case: only confirms the course when every case is passed. */
+  function finishAll() {
+    var left = CASES.map(function (C, i) { return i; }).filter(function (i) { return !done[i]; });
+    cur = -1; step = 0;
+    var d = $('#detail'); d.classList.remove('full'); document.body.classList.remove('case-open');
+    if (left.length) {
+      d.innerHTML = '<div class="finish-note"><h3>Not finished yet</h3>' +
+        '<p class="mini">You still have ' + left.length + ' case' + (left.length > 1 ? 's' : '') + ' to pass. A case only counts once its quiz is passed.</p>' +
+        '<ul class="sc-todo">' + left.map(function (i) { return '<li><button type="button" class="linkbtn" data-open="' + i + '">' + CASES[i].title + '</button></li>'; }).join('') + '</ul></div>';
+      Array.prototype.forEach.call(d.querySelectorAll('[data-open]'), function (b) { b.addEventListener('click', function () { openLab(+b.dataset.open); }); });
+    } else {
+      d.innerHTML = '<div class="finish-note"><h3>All cases completed</h3>' +
+        '<p class="mini">Every case has been passed. Your certificate appears under the progress line at the top of the cases once the server has confirmed it.</p></div>';
+      Sound.success();
+    }
+    updateProgress();
+    try { $('#labs').scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+  }
   function renderLabs() {
     buildFull();
     var nA = CASES.filter(function (C) { return kindOf(C) === 'Attack'; }).length, nS = CASES.length - nA;
@@ -2182,11 +2200,17 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     $('#labs').innerHTML = h;
     Array.prototype.forEach.call(document.querySelectorAll('.lab'), function (b) { b.addEventListener('click', function () { openLab(+b.dataset.i); }); });
     Array.prototype.forEach.call(document.querySelectorAll('.cf'), function (b) { b.addEventListener('click', function () { FILTER = b.dataset.f; renderLabs(); updateProgress(); }); });
+    updateProgress();
+  }
+  function completionMsg() {
+    var c = window.MY_CERT || {};
+    return 'All ' + CASES.length + ' cases complete.' + (c.code ? ' Certificate ' + c.code + ' issued.' : ' Your certificate is being issued.') + (c.company ? ' Your company admin will send it to you.' : '');
   }
   function updateProgress() {
     var n = Object.keys(done).length;
     var gold = Object.keys(SCORES).filter(function (k) { return SCORES[k] === qmax(+k); }).length;
     $('#prog').textContent = n + ' of ' + CASES.length + ' case files completed' + (gold ? ' · ' + gold + ' gold star' + (gold > 1 ? 's' : '') : '');
+    if (n >= CASES.length) { $('#prog').textContent += ' · ' + completionMsg(); var qs = document.getElementById('qzsave'); if (qs) qs.textContent = completionMsg(); }
     Array.prototype.forEach.call(document.querySelectorAll('[data-st]'), function (c) {
       var i = +c.dataset.st; c.className = 'chip' + (done[i] ? ' done' : ''); c.textContent = done[i] ? 'Completed' + (SCORES[i] != null ? ' · ' + (SCORES[i] === qmax(i) ? '★ ' : '') + 'quiz ' + SCORES[i] + '/' + qmax(i) : '') : 'Not started';
     });
@@ -2212,7 +2236,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
   function renderLab() {
     playId++; LIVE.cartoon = false;
     var C = CASES[cur], names = ['The story', C.quick && !C.movie ? 'How it works' : 'Watch it happen', 'How to stop it'], fpos = FULL.indexOf(cur);
-    var nextLbl = [names[1], 'How to stop it', fpos < FULL.length - 1 ? 'Next case' : 'Finish'][step];
+    var nextLbl = [names[1], 'How to stop it', fpos < FULL.length - 1 ? 'Next case' : 'Back to cases'][step];
     $('#detail').innerHTML =
       '<div class="fbar"><button class="btn btn-sm" id="xb" type="button">&larr; All cases</button><button class="xbtn" id="xc" type="button" aria-label="Close this case">&times;</button></div>' +
       '<div class="dh"><span class="labno">' + kindOf(C) + ' ' + pad2(fpos + 1) + ' of ' + pad2(FULL.length) + '</span><h2>' + C.title + '</h2></div>' +
@@ -2227,7 +2251,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     $('#nx').addEventListener('click', function () {
       if (step < 2) { step++; renderLab(); jump(); Sound.blip(760); }
       else if (fpos < FULL.length - 1) openLab(FULL[fpos + 1]);
-      else { cur = -1; $('#detail').classList.remove('full'); document.body.classList.remove('case-open'); $('#detail').innerHTML = '<p class="mini">All case files finished. Open any case again whenever you like.</p>'; Sound.success(); try { $('#labs').scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} }
+      else finishAll();
     });
     if (step === 0) stepStory(el, C);
     else if (step === 1) { if (C.quick) stepQuick(el, C); else stepWatch(el, C); }
@@ -2638,6 +2662,11 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
   }
   var speakGen = 0;
   function stopSpeech() { speakGen++; try { window.speechSynthesis.cancel(); } catch (e) {} }
+  document.addEventListener('click', function (e) {
+    var t = e.target, b = t && t.closest ? t.closest('button, a, .btn, .chip, .lab, .cf') : null;
+    if (t && t.closest && t.closest('#btv, [data-keep-talk]')) return;
+    if (b && !b.hasAttribute('data-keep-talk')) stopSpeech();
+  }, true);
   /* Split text into points, then sentences and phrases, each with a pause that matches how a person reads. */
   function splitSpeech(text) {
     var raw = String(text)
@@ -3558,25 +3587,26 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
 
   var SCORES = {}; try { SCORES = JSON.parse(localStorage.getItem('zyrix.scores')) || {}; } catch (e) {}
   var QUIZ = [
-    [['What is credential stuffing?', ['Trying passwords stolen from one website on other websites', 'Guessing a password one letter at a time', 'Sending a fake email']],
-     ['What is the best fix for reused passwords?', ['A different password for every account', 'One very long password for everything', 'Changing the password every day']],
-     ['Why is a stolen email password so dangerous?', ['Reset links for other accounts land in that mailbox', 'Emails take up a lot of space', 'It makes the computer slow']]],
-    [['What does MFA add?', ['A second lock, like a code from your phone', 'A longer password', 'A faster login']],
-     ['How did the attacker get Hilma’s password?', ['A spy program hidden in a free tool', 'He guessed it', 'The bank gave it to him']],
-     ['Which rule stops one person copying all the payroll?', ['Only the payroll manager can export it', 'Everyone can export it', 'Export it once a year']]],
-    [['What was wrong with the fake website name?', ['The letter i was swapped for the number 1', 'It was too short', 'It had no picture']],
-     ['An email says: confirm your login today. What do you do first?', ['Check the sender and website name, then report it', 'Click quickly before the deadline', 'Reply with your password']],
-     ['Before you change a customer’s bank details, you should...', ['Phone them on a number you already have', 'Reply to the email', 'Do it fast']]],
-    [['What was wrong with the shared folder?', ['Anyone with the link could open it, forever', 'It was too big', 'It had no name']],
-     ['Where should an application keep its passwords?', ['In a secrets vault', 'In a file inside the folder', 'In an email']],
-     ['How should you share a link?', ['With named people, and an end date', 'With everyone', 'With no end date']]],
-    [['What is offboarding?', ['Switching off a person’s access when they leave', 'Hiring new staff', 'Buying new laptops']],
-     ['Why do attackers love dormant accounts?', ['Nobody is watching them', 'They are faster', 'They hold more money']],
-     ['What also protects the remote login (VPN)?', ['A second lock (MFA)', 'A prettier login page', 'A bigger screen']]],
+    [['Anna uses the same password for her email and her online shop. A shop she used years ago is hacked. What is the biggest risk to Anna?', ['Criminals try that same password on her email and other accounts', 'The old shop can now read her new purchases', 'Her phone will be slowed down', 'Her phone number becomes public'], 'Criminals run lists of leaked passwords against popular sites. One leaked password that is reused opens many doors.'],
+     ['What is the most effective fix for reused passwords?', ['A unique password for every account, kept in a password manager', 'Adding a number to the end of your usual password', 'Changing your password only after someone hacks you', 'Writing all passwords in one notebook on your desk'], 'Unique passwords stop one leak from becoming many. A password manager makes unique passwords practical.'],
+     ['Why is a stolen email password especially dangerous?', ['Password-reset links for your other accounts are sent to that mailbox', 'Your email provider will charge you more', 'Your contacts will be deleted', 'Your phone will stop receiving calls'], 'Email is the key to resets. Whoever reads your inbox can reset your bank, shop and social media accounts.']],
+    [['Hilma gets a one-time code on her phone when she logs in. A criminal already knows her password. What stops them?', ['They still need the one-time code, which goes to her phone', 'The password changes itself every hour', 'The website blocks all foreign countries', 'Her phone stores the password for her'], 'A second factor is a separate proof of identity. A stolen password alone is no longer enough.'],
+     ['Which login protection is strongest against a stolen password?', ['An app-generated code or a security key you physically hold', 'A security question about your first pet', 'A four-digit PIN based on your birthday', 'A password written on a sticky note'], 'Pet names and birthdays are often on social media, so they can be guessed. An app code or key needs something you physically have.'],
+     ['What does multi-factor login mean?', ['Proving who you are with two different kinds of proof, like a password and your phone', 'Using two passwords on the same account', 'Logging in on two computers at the same time', 'Having two email addresses'], 'The three kinds of proof are something you know, something you have, and something you are. Multi-factor uses at least two different kinds.']],
+    [['A message is from “Standard8ank”, with the number 1 where the letter l should be. What is this?', ['A look-alike address made to trick you', 'A typing mistake the bank has made before', 'A special secure address for staff', 'Proof the message is old'], 'Attackers register almost identical names. Check the whole address letter by letter, not just the first word.'],
+     ['An email says: “Confirm your login today or lose access.” What should you do first?', ['Do not click. Open the bank app yourself and report the email', 'Click quickly before the deadline', 'Reply and ask whether it is real', 'Forward it to your friends so they can check'], 'Urgency is the main tool of phishing. A bank does not need you to confirm through a link in an email.'],
+     ['A customer emails asking you to change their bank details. What should you do before changing anything?', ['Phone the customer on a number you already had on file', 'Reply to the same email to confirm', 'Change it quickly to keep the customer happy', 'Ask the sender to confirm on WhatsApp'], 'Check through a channel the attacker cannot control. The phone number in the email may belong to the criminal.']],
+    [['A shared-folder link was posted publicly and has no end date. What is the risk?', ['Anyone who finds the link can open the files, now and later', 'The files will be deleted automatically', 'The link only works on Mondays', 'Only the folder owner can see the files'], 'A link is a key. Without a named audience and an end date, a copied key works for as long as the folder exists.'],
+     ['Where should an application keep its passwords and keys?', ['In a secrets vault or the server settings, never in code or shared files', 'In a shared document so the team can find them', 'Inside the code on GitHub so they are backed up', 'In an email to the developer'], 'Code and shared files get copied. Secrets belong somewhere only the running system can read.'],
+     ['What is the safest way to share a client file?', ['With named people, view-only access and an end date', 'With anyone who has the link, so it is easy', 'Through a public link posted on the website', 'By emailing the password separately to everyone'], 'Limit who can open it, what they can do, and for how long.']],
+    [['What is offboarding?', ['Switching off a person’s access as soon as they leave', 'A welcome session for new staff', 'Buying laptops for the team', 'Changing the office Wi-Fi password once a year'], 'Old staff accounts that stay active are one of the most common ways attackers get in.'],
+     ['Why do attackers like dormant accounts?', ['Nobody notices when they are used, so the activity looks normal', 'They usually hold more money', 'They are always faster to log in', 'They never need a password'], 'Dormant accounts often keep old passwords and permissions, and nobody reads their logs.'],
+     ['A former employee’s remote login (VPN) still works. What should protect remote access?', ['Multi-factor login and a regular review of the account list', 'A bigger screen on the login page', 'A shorter password that people can remember', 'Turning off the logs to save storage'], 'Remote access is a main door into the company. Two kinds of proof and regular account reviews close it.']],
     [['What is BEC?', ['A criminal pretends to be the boss or a supplier to move money', 'A broken computer', 'A type of password']],
      ['What stops one tricked person from paying a fake invoice?', ['Two-person approval', 'Paying faster', 'Hiding the email']],
      ['What can public posts about work give an attacker?', ['Names, jobs and facts to make a scam look real', 'Nothing at all', 'Faster internet']]]
   ];
+  var LASTPOS = {};
   function quizMount(box, ci) {
     var Q = CASES[ci].quiz || QUIZ[ci], qi = 0, score = 0, id = playId;
     if (!Q) { box.innerHTML = ''; return; }
@@ -3590,6 +3620,9 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       if (id !== playId) return;
       var q = Q[qi], o = q[1].map(function (t, i) { return { t: t, ok: i === 0 }; });
       for (var i = o.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = o[i]; o[i] = o[j]; o[j] = x; }
+      var lpKey = ci + ':' + qi, pos = o.findIndex(function (x) { return x.ok; });
+      if (LASTPOS[lpKey] === pos && o.length > 1) { var alt = (pos + 1 + Math.floor(Math.random() * (o.length - 1))) % o.length, tmp = o[pos]; o[pos] = o[alt]; o[alt] = tmp; pos = alt; }
+      LASTPOS[lpKey] = pos;
       b.innerHTML = '<p class="qz-q"><span class="mini">Question ' + (qi + 1) + ' of ' + Q.length + '</span><b>' + q[0] + '</b></p><div class="qz-o">' +
         o.map(function (x, k) { return '<button type="button" class="btn" data-k="' + k + '">' + x.t + '</button>'; }).join('') + '</div><div class="qz-f" aria-live="polite"></div>';
       [].forEach.call(b.querySelectorAll('.qz-o .btn'), function (bt) {
@@ -3597,7 +3630,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
           var k = +bt.dataset.k, good = o[k].ok; if (good) score++;
           if (qi === Q.length - 1) recordFinal();
           [].forEach.call(b.querySelectorAll('.qz-o .btn'), function (z, n) { z.disabled = true; if (o[n].ok) z.classList.add('good'); else if (n === k) z.classList.add('bad'); });
-          var okw = ['Yes! Well done.', 'Spot on.', 'Correct. You are getting good at this.'], msg = good ? okw[Math.floor(Math.random() * okw.length)] : 'Not quite, and that is exactly how scammers win. The answer is: ' + q[1][0] + '. Now you know it.';
+          var okw = ['Yes! Well done.', 'Spot on.', 'Correct. You are getting good at this.'], msg = (good ? okw[Math.floor(Math.random() * okw.length)] : 'Not quite, and that is how scammers win. The answer is: ' + q[1][0] + '.') + (q[2] ? ' Why: ' + q[2] : '');
           var f = b.querySelector('.qz-f'); f.textContent = msg; f.className = 'qz-f ' + (good ? 'ok' : 'no');
           if (good) Sound.success(); else Sound.hit();
           say(msg);
