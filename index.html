@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="zyrix-build" content="4173a3d38e38"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-JB0Nu03WqdwqOW6K+ELFoScuzf9ZD3OuVkw8QLIYo9E=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://bdmefujjlctpjqqvjlyu.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="zyrix-build" content="2fb9f0c6258b"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-T7HZBYOL6TAnEuHXrtUFvG0aNeJxPWQ1oyF2T2eRLME=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://bdmefujjlctpjqqvjlyu.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
 <style>[hidden]{display:none!important}html{color-scheme:dark;background:#070b14}body{margin:0}img{max-width:100%}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -898,6 +898,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
 
   /* ---------- auth (Supabase: real accounts, passwords stored scrambled by Supabase) ---------- */
   var SB = { url: 'https://bdmefujjlctpjqqvjlyu.supabase.co', key: 'sb_publishable_wYH91xnVDY8U4MX0Vf359A_8NNiYc4H' };
+  initReview();
   var mode = 'login', busy = false, SESSION_KEY = 'zyrix.session';
   function sbFetch(path, body, token) {
     var h = { 'Content-Type': 'application/json', apikey: SB.key };
@@ -5181,6 +5182,58 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     var bs = CASES[x[0]].movie.beats;
     for (var i = 0; i < bs.length; i++) if (bs[i][0] === 'cap' && bs[i][1].indexOf(x[1]) === 0) { bs.splice(i, 0, ['ask', x[2]]); break; }
   });
+  /* ---------- staff request review: the admin opens the email link, which is this page with #review=TOKEN ---------- */
+  function initReview() {
+    var m = /^#review=([a-f0-9]{64})$/.exec(location.hash || '');
+    if (!m) return;
+    var token = m[1];
+    var box = document.createElement('div');
+    box.style.cssText = 'position:fixed;inset:0;z-index:99999;background:#070b14;color:#e6edf7;overflow:auto;font-family:system-ui,sans-serif;';
+    var wrap = document.createElement('div');
+    wrap.style.cssText = 'max-width:520px;margin:0 auto;padding:48px 16px;line-height:1.5;';
+    var h = document.createElement('h1');
+    h.style.cssText = 'font-size:22px;margin:0 0 16px;';
+    h.textContent = 'Zyrix staff request';
+    var out = document.createElement('div');
+    out.textContent = 'Loading...';
+    wrap.appendChild(h); wrap.appendChild(out); box.appendChild(wrap);
+    document.body.appendChild(box);
+    function say(msg) { out.textContent = ''; var p = document.createElement('p'); p.textContent = msg; out.appendChild(p); }
+    function send(payload) {
+      return fetch(SB.url + '/functions/v1/company-admin', {
+        method: 'POST', headers: { 'Content-Type': 'application/json', apikey: SB.key }, body: JSON.stringify(payload)
+      }).then(function (r) { return r.json(); });
+    }
+    send({ action: 'review', token: token }).then(function (d) {
+      if (!d || !d.ok) { say((d && d.error) || 'This link is not valid.'); return; }
+      out.textContent = '';
+      var p = document.createElement('p');
+      var who = document.createElement('b'); who.textContent = d.name;
+      var co = document.createElement('b'); co.textContent = d.company;
+      p.appendChild(who);
+      p.appendChild(document.createTextNode(' (' + d.email + ') wants to join '));
+      p.appendChild(co);
+      p.appendChild(document.createTextNode('.'));
+      out.appendChild(p);
+      var row = document.createElement('div');
+      row.style.cssText = 'margin-top:20px;display:flex;gap:10px;';
+      [['Approve', 'approve'], ['Reject', 'reject']].forEach(function (x) {
+        var btn = document.createElement('button');
+        btn.textContent = x[0];
+        btn.style.cssText = 'padding:10px 18px;font-size:15px;cursor:pointer;';
+        btn.onclick = function () {
+          Array.prototype.forEach.call(row.querySelectorAll('button'), function (q) { q.disabled = true; });
+          send({ action: 'decide', token: token, decision: x[1] }).then(function (r) {
+            if (r && r.ok) say(r.status === 'approved' ? 'Approved. They are now part of the company.' : 'Rejected. They have not been added.');
+            else say((r && r.error) || 'Something went wrong. Try again.');
+          }).catch(function () { say('Could not reach the server. Try again.'); });
+        };
+        row.appendChild(btn);
+      });
+      out.appendChild(row);
+    }).catch(function () { say('Could not reach the server. Try again.'); });
+  }
+
   botInit();
 })();
 </script>
