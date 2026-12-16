@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="zyrix-build" content="3aeeb0e19424"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-I0J/85nzdRw7b8lXc/S0nXG7FOCBkQF0lT67Pt95SJA=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://bdmefujjlctpjqqvjlyu.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="zyrix-build" content="3aeeb0e19424"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-3DH/MUIXZz537Sin++VWkBlVzbNuUmSI4k2UG+jqqVo=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://bdmefujjlctpjqqvjlyu.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
 <style>[hidden]{display:none!important}html{color-scheme:dark;background:#070b14}body{margin:0}img{max-width:100%}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -584,6 +584,11 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
           <input id="f-email" type="email" autocomplete="email" placeholder="you@example.com">
           <label for="f-pass">Password</label>
           <input id="f-pass" type="password" autocomplete="current-password" placeholder="Your password">
+          <div id="pass2-wrap" hidden>
+            <label for="f-pass2">Confirm password</label>
+            <input id="f-pass2" type="password" autocomplete="new-password" placeholder="Type the password again">
+          </div>
+          <label class="show-pw"><input id="show-pw" type="checkbox"> Show password</label>
           <div id="ts" class="ts" hidden></div>
           <p class="err" id="err" role="alert" aria-live="polite"></p>
           <div class="row">
@@ -918,9 +923,11 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     $('#name-wrap').hidden = !s; $('#forgot').hidden = s;
     $('#go').textContent = s ? 'Create account' : 'Log in';
     $('#f-pass').setAttribute('autocomplete', s ? 'new-password' : 'current-password');
+    $('#pass2-wrap').hidden = !s;
     $('#err').textContent = '';
     Sound.blip(s ? 760 : 620);
   }
+  $('#show-pw').addEventListener('change', function () { var ty = this.checked ? 'text' : 'password'; $('#f-pass').type = ty; $('#f-pass2').type = ty; });
   $('#tab-login').addEventListener('click', function () { setMode('login'); });
   $('#tab-signup').addEventListener('click', function () { setMode('signup'); });
   function fail(msg) { $('#err').textContent = msg; Sound.error(); }
@@ -964,7 +971,9 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail('Enter a valid email address.');
     if (mode === 'signup') {
       if (!name) return fail('Enter your name.');
+      if (!/^[A-Za-z\u00C0-\u024F][A-Za-z\u00C0-\u024F '\-]*$/.test(name)) return fail('Your name can only have letters, spaces, apostrophes and hyphens.');
       var pw = pwProblem(pass, email); if (pw) return fail(pw);
+      if (pass !== $('#f-pass2').value) return fail('The two passwords do not match. Type the same password in both boxes.');
     } else if (!pass) return fail('Enter your password.');
     if (navigator.onLine === false) return fail('You are offline. Connect to the internet to log in or sign up.');
     if (mode !== 'signup' && Date.now() < LK.until) return fail('Too many wrong tries. Wait ' + Math.ceil((LK.until - Date.now()) / 1000) + ' seconds.');
@@ -1517,9 +1526,8 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     }, 5000);
   }
   /* ---------- join: the person types their work email, and a link is emailed to that inbox ---------- */
-  var CONFIRM_KEY = 'zyConfirmToken';
-  function pendingConfirmToken() { try { return sessionStorage.getItem(CONFIRM_KEY) || ''; } catch (e) { return ''; } }
-  function forgetConfirmToken() { try { sessionStorage.removeItem(CONFIRM_KEY); } catch (e) {} }
+  function pendingConfirmToken() { try { return sessionStorage.getItem('zyConfirmToken') || ''; } catch (e) { return ''; } }
+  function forgetConfirmToken() { try { sessionStorage.removeItem('zyConfirmToken'); } catch (e) {} }
   // Opening the emailed link stores its token, so it still works after the person logs in.
   function initConfirmLink() {
     var m = /[?&]confirm=([a-f0-9]{64})/.exec(location.search || '');
@@ -1528,13 +1536,22 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     history.replaceState(null, '', location.pathname);
     if (readSession()) setTimeout(openCompany, 0);
   }
-  function coInput(type, placeholder) {
+  // What each box allows, cleaned as the person types.
+  var RX_NAME = /[^A-Za-zÀ-ɏ '\-]/g;
+  var RX_CODE = /[^A-Za-z0-9\-]/g;
+  var RX_DIGITS = /\D/g;
+  function coInput(type, placeholder, clean) {
     var i = document.createElement('input');
     i.type = type; i.placeholder = placeholder; i.autocomplete = 'off';
     i.setAttribute('aria-label', placeholder);
-    i.style.cssText = 'display:block;width:100%;margin:0 0 8px;';
+    i.style.cssText = 'display:block;width:100%;box-sizing:border-box;margin:0 0 10px;padding:10px 12px;border-radius:8px;font:inherit;';
+    if (clean) i.addEventListener('input', function () { var v = i.value.replace(clean, ''); if (v !== i.value) i.value = v; });
     return i;
   }
+  var COUNTRIES = [
+    ['Namibia', '+264'], ['South Africa', '+27'], ['Angola', '+244'], ['Botswana', '+267'],
+    ['Zambia', '+260'], ['Zimbabwe', '+263'], ['Kenya', '+254'], ['United Kingdom', '+44'], ['United States', '+1']
+  ];
   function coAwaitingEmail(text) {
     coStopPoll();
     var body = $('#cobody'); body.textContent = '';
@@ -1570,17 +1587,31 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     coStopPoll();
     if (pendingConfirmToken()) { runConfirm(); return; }
     var body = $('#cobody'); body.textContent = '';
-    body.appendChild(oel('p', '', note || 'You are not in a company yet. Type your work email. We will send a link to that inbox to confirm it.'));
-    var em = coInput('email', 'Your email address');
-    var nm = coInput('text', 'First and last name');
-    var co = coInput('text', 'Company name');
-    var jt = coInput('text', 'Job title');
-    var en = coInput('text', 'Employee number');
+    body.appendChild(oel('p', '', note || 'Type your work email. We will send a link to that inbox to confirm it. Your company admin then checks the request.'));
+    var em = coInput('email', 'Your email address', null);
     var extra = oel('div', ''); extra.hidden = true;
+    var nm = coInput('text', 'First and last name', RX_NAME);
+    var co = coInput('text', 'Company name', null);
+    var jt = coInput('text', 'Job title', RX_NAME);
+    var en = coInput('text', 'Employee number (optional)', RX_CODE);
+    var cc = document.createElement('select');
+    cc.setAttribute('aria-label', 'Country code');
+    cc.style.cssText = 'display:block;width:100%;box-sizing:border-box;margin:0 0 10px;padding:10px 12px;border-radius:8px;font:inherit;';
+    COUNTRIES.forEach(function (c) {
+      var o = document.createElement('option'); o.value = c[1]; o.textContent = c[0] + ' (' + c[1] + ')';
+      if (c[0] === 'Namibia') o.selected = true;
+      cc.appendChild(o);
+    });
+    var ph = coInput('tel', 'Phone number (optional)', RX_DIGITS); ph.inputMode = 'numeric';
     extra.appendChild(nm); extra.appendChild(co); extra.appendChild(jt); extra.appendChild(en);
+    extra.appendChild(cc); extra.appendChild(ph);
     var btn = oel('button', 'btn btn-primary', 'Send me a link'); btn.type = 'button';
+    var skip = oel('button', 'btn btn-sm', 'Skip'); skip.type = 'button';
+    skip.addEventListener('click', function () { coStopPoll(); openApp(); });
     var msg = oel('p', 'mini'); msg.setAttribute('aria-live', 'polite');
-    body.appendChild(em); body.appendChild(extra); body.appendChild(btn); body.appendChild(msg);
+    body.appendChild(em); body.appendChild(extra);
+    var row = oel('div', 'row'); row.appendChild(btn); row.appendChild(skip);
+    body.appendChild(row); body.appendChild(msg);
     if (!skipCheck) {
       coCall({ action: 'join_status' }).then(function (r) {
         if (!r.ok || !r.j) return;
@@ -1592,7 +1623,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       var email = em.value.trim();
       if (!email) { msg.textContent = 'Type your email address first.'; return; }
       btn.disabled = true; msg.textContent = 'Sending...';
-      coCall({ action: 'start_join', email: email, full_name: nm.value, company_name: co.value, job_title: jt.value, employee_no: en.value }).then(function (r) {
+      coCall({ action: 'start_join', email: email, full_name: nm.value, company_name: co.value, job_title: jt.value, employee_no: en.value, phone_code: cc.value, phone: ph.value }).then(function (r) {
         btn.disabled = false;
         var j = r.j || {};
         if (j.needs_details) { extra.hidden = false; msg.textContent = j.error || 'Fill in the details below.'; return; }
