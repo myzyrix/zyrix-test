@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="zyrix-build" content="e1330ba31631"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-qyNlOGTfwpuUa1TZejHdHFPKVoOe0Ht1XzgtXjga/to=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://bdmefujjlctpjqqvjlyu.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="zyrix-build" content="e1330ba31631"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-GBkh81i+HdcJZe4rY0JehgsHGj/8zbDvRMc7xqFJ3Eo=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://bdmefujjlctpjqqvjlyu.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
 <style>[hidden]{display:none!important}html{color-scheme:dark;background:#070b14}body{margin:0}img{max-width:100%}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -631,8 +631,14 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
           <input id="f-email" type="email" autocomplete="email" placeholder="you@example.com">
           <label for="f-pass">Password</label>
           <input id="f-pass" type="password" autocomplete="current-password" placeholder="Your password">
+          <div id="pass2-wrap" hidden>
+            <label for="f-pass2">Confirm password</label>
+            <input id="f-pass2" type="password" autocomplete="new-password" placeholder="Type the password again">
+          </div>
+          <label class="show-pw"><input id="show-pw" type="checkbox"> Show password</label>
           <div id="ts" class="ts" hidden></div>
           <p class="err" id="err" role="alert" aria-live="polite"></p>
+        <p class="mini" style="margin-top:12px">New company? <button class="btn btn-sm" id="regbtn" type="button">Register your company</button></p>
           <div class="row">
             <button class="btn btn-primary" id="go" type="submit">Log in</button>
             <button class="btn btn-sm" id="forgot" type="button">Forgot password?</button>
@@ -732,9 +738,47 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
         <p class="mini">Source: Standard Bank's published fraud rules (South Africa site). Check the Namibian Standard Bank site too.</p>
       </details>
     </section>
+    <section id="view-register" hidden>
+      <h2>Register your company</h2>
+      <div class="card">
+        <h3>How Zyrix works</h3>
+        <ul>
+          <li>Your company gets one admin. The admin sees each staff member's progress.</li>
+          <li>Staff join by typing their work email. Or they ask, and the admin approves them.</li>
+          <li>Test build: a free trial of 30 days comes first. After that, the price is N$ 50 per joined staff member each month, with a minimum of N$ 50.</li>
+          <li>Each invoice is due within 7 days. If it is not paid by then, the admin cannot open staff progress until it is paid. Staff training stays open.</li>
+          <li>Zyrix checks every request. Nothing becomes a company until the Zyrix owner approves it.</li>
+        </ul>
+        <details>
+          <summary>Read the Terms and Conditions</summary>
+          <p class="mini">Test build draft. A lawyer must check the final wording before live use.</p>
+          <p class="mini">1. Zyrix provides cybersecurity awareness training for staff of the company.</p>
+          <p class="mini">2. The company admin is responsible for the staff they add and for keeping the admin login safe.</p>
+          <p class="mini">3. Zyrix stores staff names, emails and training progress to run the service. Only the company admin and Zyrix can see them.</p>
+          <p class="mini">4. Invoices are issued monthly. Unpaid invoices lock the admin's progress view after 7 days. Staff training is not locked.</p>
+          <p class="mini">5. The company can stop using Zyrix at any time. Zyrix may end the service with notice.</p>
+        </details>
+        <label style="display:block;margin-top:12px"><input id="reg-terms" type="checkbox"> I have read How Zyrix works and I accept the Terms and Conditions.</label>
+      </div>
+      <div class="card">
+        <label for="reg-company">Company name</label>
+        <input id="reg-company" type="text" placeholder="The company's name">
+        <label for="reg-name">Admin's full name</label>
+        <input id="reg-name" type="text" placeholder="The person who will manage staff">
+        <label for="reg-email">Admin's work email</label>
+        <input id="reg-email" type="email" placeholder="admin@company.com">
+        <label for="reg-phone">Admin's phone (optional)</label>
+        <input id="reg-phone" type="text" inputmode="tel" placeholder="e.g. +264 81 123 4567">
+        <div class="row">
+          <button class="btn btn-primary" id="reg-send" type="button">Send request</button>
+          <button class="btn btn-sm" id="reg-back" type="button">← Back</button>
+        </div>
+        <p class="mini" id="reg-msg" role="alert" aria-live="polite"></p>
+      </div>
+    </section>
     <section id="view-company" hidden>
       <h2 id="co-title">My company</h2>
-      <p class="mini">Join a company with its code, or see your company's progress if you run it.</p>
+      <p class="mini">Join with your work email, or see your company's progress if you run it.</p>
       <div class="who"><button class="btn btn-sm" id="coback" type="button">← Back</button> <button class="btn btn-primary btn-sm" id="copdf" type="button" hidden>Download audit certificate</button></div>
       <div id="cobody"></div>
       <div id="colo" hidden>
@@ -946,6 +990,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
   /* ---------- auth (Supabase: real accounts, passwords stored scrambled by Supabase) ---------- */
   var SB = { url: 'https://bdmefujjlctpjqqvjlyu.supabase.co', key: 'sb_publishable_wYH91xnVDY8U4MX0Vf359A_8NNiYc4H' };
   initReview();
+  initConfirmLink();
   var mode = 'login', busy = false, SESSION_KEY = 'zyrix.session';
   function sbFetch(path, body, token) {
     var h = { 'Content-Type': 'application/json', apikey: SB.key };
@@ -964,9 +1009,11 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     $('#name-wrap').hidden = !s; $('#forgot').hidden = s;
     $('#go').textContent = s ? 'Create account' : 'Log in';
     $('#f-pass').setAttribute('autocomplete', s ? 'new-password' : 'current-password');
+    $('#pass2-wrap').hidden = !s;
     $('#err').textContent = '';
     Sound.blip(s ? 760 : 620);
   }
+  $('#show-pw').addEventListener('change', function () { var ty = this.checked ? 'text' : 'password'; $('#f-pass').type = ty; $('#f-pass2').type = ty; });
   $('#tab-login').addEventListener('click', function () { setMode('login'); });
   $('#tab-signup').addEventListener('click', function () { setMode('signup'); });
   function fail(msg) { $('#err').textContent = msg; Sound.error(); }
@@ -1010,7 +1057,9 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail('Enter a valid email address.');
     if (mode === 'signup') {
       if (!name) return fail('Enter your name.');
+      if (!/^[A-Za-z\u00C0-\u024F][A-Za-z\u00C0-\u024F '\-]*$/.test(name)) return fail('Your name can only have letters, spaces, apostrophes and hyphens.');
       var pw = pwProblem(pass, email); if (pw) return fail(pw);
+      if (pass !== $('#f-pass2').value) return fail('The two passwords do not match. Type the same password in both boxes.');
     } else if (!pass) return fail('Enter your password.');
     if (navigator.onLine === false) return fail('You are offline. Connect to the internet to log in or sign up.');
     if (mode !== 'signup' && Date.now() < LK.until) return fail('Too many wrong tries. Wait ' + Math.ceil((LK.until - Date.now()) / 1000) + ' seconds.');
@@ -1129,6 +1178,43 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
   }
   function oel(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function obox(title) { var b = oel('div', 'own-box'); b.appendChild(oel('h3', '', title)); return b; }
+  function ownRequestsBox() {
+    var box = obox('Pending company requests'), list = oel('div', '');
+    box.appendChild(list);
+    function load() {
+      list.textContent = 'Loading...';
+      coCall({ action: 'company_requests' }).then(function (r) {
+        list.textContent = '';
+        if (!r.ok || !r.j || !Array.isArray(r.j.requests)) { list.appendChild(oel('p', 'mini', (r.j && r.j.error) || 'Could not load requests.')); return; }
+        if (!r.j.requests.length) { list.appendChild(oel('p', 'mini', 'No pending requests.')); return; }
+        r.j.requests.forEach(function (q) {
+          var row = oel('div', ''); row.style.cssText = 'padding:12px 0;border-top:1px solid rgba(128,128,128,.25)';
+          row.appendChild(oel('b', '', q.company_name));
+          row.appendChild(oel('p', 'mini', 'Admin: ' + q.admin_name + ' · ' + q.admin_email + (q.admin_phone ? ' · ' + q.admin_phone : '')));
+          row.appendChild(oel('p', 'mini', 'Terms accepted: ' + new Date(q.terms_accepted_at).toLocaleString()));
+          var br = oel('div', 'row'), ap = oel('button', 'btn btn-primary btn-sm', 'Approve'), rj = oel('button', 'btn btn-sm', 'Reject');
+          ap.type = 'button'; rj.type = 'button';
+          var armed = false;
+          ap.addEventListener('click', function () {
+            if (!armed) { armed = true; ap.textContent = 'Press again to approve'; return; }
+            decide(q.id, 'approve');
+          });
+          rj.addEventListener('click', function () { decide(q.id, 'reject'); });
+          br.appendChild(ap); br.appendChild(rj); row.appendChild(br); list.appendChild(row);
+          function decide(id, d) {
+            ap.disabled = true; rj.disabled = true;
+            coCall({ action: 'decide_company', id: id, decision: d }).then(function (x) {
+              if (x.ok && x.j && x.j.ok) { load(); return; }
+              ap.disabled = false; rj.disabled = false;
+              row.appendChild(oel('p', 'err', (x.j && x.j.error) || 'Could not save. Try again.'));
+            });
+          }
+        });
+      });
+    }
+    load();
+    return box;
+  }
   function obars(rows) {
     var w = document.createDocumentFragment(), mx = 1; rows.forEach(function (r) { if (r[1] > mx) mx = r[1]; });
     if (!rows.length) w.appendChild(oel('p', 'mini', 'Nothing yet.'));
@@ -1144,7 +1230,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
   /* ---- owner status: every check runs by itself (on the server and in the browser). Nothing to tick by hand. ---- */
   var OWN_ROWS = [
     ['db', 'Database'], ['co', 'Company service'], ['sc', 'Scam checker AI'], ['zy', 'Zy AI'],
-    ['brevo', 'Email sender'], ['groq', 'Groq key'], ['joincode', 'Old join code'], ['siteurl', 'Site address'],
+    ['brevo', 'Email sender'], ['groq', 'Groq key'], ['siteurl', 'Site address'],
     ['jwt', 'Server login rules'], ['mfa', 'Two-step login']
   ];
   var OWN_COL = { ok: '#2bd27b', warn: '#ffb347', bad: '#ff5c6c', pending: '#9aa6bf' };
@@ -1197,7 +1283,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       var e = rowsEl[id]; if (!e) return;
       var nd = ownDot(state); e.row.replaceChild(nd, e.dot); e.dot = nd; e.txt.textContent = text || '';
     }
-    var SERVER_IDS = ['brevo', 'groq', 'joincode', 'siteurl'];
+    var SERVER_IDS = ['brevo', 'groq', 'siteurl'];
     function runAll() {
       var ss = readSession(), hdr = { 'Content-Type': 'application/json', apikey: SB.key, Authorization: 'Bearer ' + (ss && ss.at ? ss.at : '') };
       OWN_ROWS.forEach(function (r) { setRow(r[0], 'pending', ''); });
@@ -1325,6 +1411,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       var quietN = Math.max(0, users.length - activeN);
 
       body.appendChild(ownerStatusBox(true));
+      body.appendChild(ownRequestsBox());
 
       var tiles = oel('div', 'own-tiles');
       function tile(n, l, cls) { var t = oel('div', 'own-tile ' + cls); t.appendChild(oel('b', '', String(n))); t.appendChild(oel('span', '', l)); tiles.appendChild(t); }
@@ -1732,7 +1819,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
   }
   $('#aicheck').addEventListener('click', function () { var out = $('#aicout'); out.textContent = 'Checking Zy...'; ownZyAsk().then(function (x) { var z = ownZyResult(x); out.textContent = z[0] === 'ok' ? '✓ Connected. Zy is working.' : '✗ ' + z[1]; }); });
   $('#aicheck2').addEventListener('click', function () { aiCheck('/functions/v1/scam-ai', 'the scam checker'); });
-  /* ---- My company page: join with a code, or see your company's progress (admins) ---- */
+  /* ---- My company page: join with a work email, or see your company's progress (admins) ---- */
   function coProfile() {
     var ss = readSession(); if (!ss || !ss.at) return Promise.resolve(null);
     return sbFetch('/auth/v1/user', null, ss.at).then(function (u) {
@@ -1761,29 +1848,134 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       coCall({ action: 'join_status' }).then(function (r) {
         if (!r.ok || !r.j) return;
         if (r.j.status === 'joined') { coStopPoll(); openCompany(); }
-        else if (r.j.status === 'rejected') { coStopPoll(); coJoin('Your request was not approved. Ask the company admin for the code again.'); }
+        else if (r.j.status === 'rejected') { coStopPoll(); coJoin('Your request was not approved by the company.', true); }
       });
     }, 5000);
   }
-  function coJoin(note) {
+  /* ---------- join: the person types their work email, and a link is emailed to that inbox ---------- */
+  function pendingConfirmToken() { try { return sessionStorage.getItem('zyConfirmToken') || ''; } catch (e) { return ''; } }
+  function forgetConfirmToken() { try { sessionStorage.removeItem('zyConfirmToken'); } catch (e) {} }
+  // Opening the emailed link stores its token, so it still works after the person logs in.
+  function initConfirmLink() {
+    var m = /[?&]confirm=([a-f0-9]{64})/.exec(location.search || '');
+    if (!m) return;
+    try { sessionStorage.setItem('zyConfirmToken', m[1]); } catch (e) {}
+    history.replaceState(null, '', location.pathname);
+    if (readSession()) setTimeout(openCompany, 0);
+  }
+  // Brings the company section into view, so the person does not have to scroll to find it.
+  function scrollCompany() {
+    var v = $('#view-company');
+    if (v && !v.hidden) v.scrollIntoView({ block: 'start' });
+  }
+  // What each box allows, cleaned as the person types.
+  var RX_NAME = /[^A-Za-zÀ-ɏ '\-]/g;
+  var RX_DIGITS = /\D/g;
+  var COUNTRIES = [
+    ['Namibia', '+264'], ['South Africa', '+27'], ['Angola', '+244'], ['Botswana', '+267'],
+    ['Zambia', '+260'], ['Zimbabwe', '+263'], ['Kenya', '+254'], ['United Kingdom', '+44'], ['United States', '+1']
+  ];
+  // Same national-number rules as the server (digits only, no leading 0).
+  var PHONE_RULES = {
+    '+264': /^8\d{8}$/, '+27': /^[6-8]\d{8}$/, '+244': /^9\d{8}$/, '+267': /^7\d{7}$/, '+260': /^9[5-7]\d{7}$/,
+    '+263': /^7\d{8}$/, '+254': /^[17]\d{8}$/, '+44': /^7\d{9}$/, '+1': /^[2-9]\d{9}$/
+  };
+  function coInput(type, placeholder, clean) {
+    var i = document.createElement('input');
+    i.type = type; i.placeholder = placeholder; i.autocomplete = 'off';
+    i.setAttribute('aria-label', placeholder);
+    i.style.cssText = 'display:block;width:100%;box-sizing:border-box;margin:0 0 10px;padding:10px 12px;border-radius:8px;font:inherit;';
+    if (clean) i.addEventListener('input', function () { var v = i.value.replace(clean, ''); if (v !== i.value) i.value = v; });
+    return i;
+  }
+  function coAwaitingEmail(text) {
     coStopPoll();
     var body = $('#cobody'); body.textContent = '';
-    body.appendChild(oel('p', '', note || 'You are not in a company yet. Ask your company for its join code.'));
-    var row = oel('div', 'row');
-    var inp = document.createElement('input'); inp.type = 'text'; inp.maxLength = 20; inp.autocomplete = 'off'; inp.placeholder = 'Join code'; inp.setAttribute('aria-label', 'Company join code');
-    var btn = oel('button', 'btn btn-primary', 'Join'); btn.type = 'button';
+    body.appendChild(oel('p', '', text || 'We sent a link to your email. Open it and click the link to finish. The link works for 5 days.'));
+    body.appendChild(oel('p', 'mini', 'This page will update by itself once you have confirmed.'));
+    var again = oel('button', 'btn', 'Use a different email'); again.type = 'button';
+    again.addEventListener('click', function () { coJoin('', true); });
+    body.appendChild(again);
+    scrollCompany();
+    coPoll = setInterval(function () {
+      coCall({ action: 'join_status' }).then(function (r) {
+        if (!r.ok || !r.j) return;
+        if (r.j.status === 'joined') { coStopPoll(); openCompany(); }
+        else if (r.j.status === 'pending') coWaiting();
+      });
+    }, 5000);
+  }
+  // Opens the emailed link: the server checks it and, if it is good, joins the company or sends the admin a request.
+  function runConfirm() {
+    var token = pendingConfirmToken();
+    var body = $('#cobody'); body.textContent = '';
+    body.appendChild(oel('p', '', 'Confirming your email...'));
+    scrollCompany();
+    coCall({ action: 'confirm', token: token }).then(function (r) {
+      var j = r.j || {};
+      forgetConfirmToken();
+      if (r.ok && j.ok) {
+        if (j.status === 'joined') { checkCompany(); openCompany(); return; }
+        coWaiting(); scrollCompany(); return;
+      }
+      coJoin(j.error || 'This link did not work. Start again.', true);
+    });
+  }
+  function coJoin(note, skipCheck) {
+    coStopPoll();
+    if (pendingConfirmToken()) { runConfirm(); return; }
+    var body = $('#cobody'); body.textContent = '';
+    body.appendChild(oel('p', '', note || 'Type your work email. We will send a link to that inbox to confirm it. Your company admin then checks the request.'));
+    var em = coInput('email', 'Your email address', null);
+    var extra = oel('div', ''); extra.hidden = true;
+    var fn = coInput('text', 'First name', RX_NAME);
+    var ln = coInput('text', 'Last name', RX_NAME);
+    var co = coInput('text', 'Company name', null);
+    var jt = coInput('text', 'Job title', RX_NAME);
+    var cc = document.createElement('select');
+    cc.setAttribute('aria-label', 'Country code');
+    cc.style.cssText = 'display:block;width:100%;box-sizing:border-box;margin:0 0 10px;padding:10px 12px;border-radius:8px;font:inherit;';
+    COUNTRIES.forEach(function (c) {
+      var o = document.createElement('option'); o.value = c[1]; o.textContent = c[0] + ' (' + c[1] + ')';
+      if (c[0] === 'Namibia') o.selected = true;
+      cc.appendChild(o);
+    });
+    var ph = coInput('tel', 'Phone number (optional), e.g. 81 123 4567', RX_DIGITS);
+    ph.inputMode = 'numeric'; ph.maxLength = 12;
+    // The leading 0 is not needed with a country code, so it is removed as the number is typed.
+    ph.addEventListener('input', function () { var v = ph.value.replace(RX_DIGITS, '').replace(/^0+/, ''); if (v !== ph.value) ph.value = v; });
+    extra.appendChild(fn); extra.appendChild(ln); extra.appendChild(co); extra.appendChild(jt);
+    extra.appendChild(cc); extra.appendChild(ph);
+    var btn = oel('button', 'btn btn-primary', 'Send me a link'); btn.type = 'button';
+    var skip = oel('button', 'btn btn-sm', 'Skip'); skip.type = 'button';
+    skip.addEventListener('click', function () { coStopPoll(); openApp(); });
     var msg = oel('p', 'mini'); msg.setAttribute('aria-live', 'polite');
-    row.appendChild(inp); row.appendChild(btn); body.appendChild(row); body.appendChild(msg);
-    // If a request is already waiting (for example after a page reload), show the waiting view straight away.
-    coCall({ action: 'join_status' }).then(function (r) { if (r.ok && r.j && r.j.status === 'pending') coWaiting(); });
+    body.appendChild(em); body.appendChild(extra);
+    var row = oel('div', 'row'); row.appendChild(btn); row.appendChild(skip);
+    body.appendChild(row); body.appendChild(msg);
+    scrollCompany();
+    if (!skipCheck) {
+      coCall({ action: 'join_status' }).then(function (r) {
+        if (!r.ok || !r.j) return;
+        if (r.j.status === 'pending') coWaiting();
+        else if (r.j.status === 'awaiting_email') coAwaitingEmail();
+      });
+    }
     btn.addEventListener('click', function () {
-      var code = inp.value.trim(); if (!code) { msg.textContent = 'Type the code first.'; return; }
-      btn.disabled = true; msg.textContent = 'Joining...';
-      coCall({ action: 'join', code: code }).then(function (r) {
+      var email = em.value.trim();
+      if (!email) { msg.textContent = 'Type your email address first.'; return; }
+      var digits = ph.value.replace(RX_DIGITS, '');
+      if (digits && !(PHONE_RULES[cc.value] && PHONE_RULES[cc.value].test(digits))) {
+        msg.textContent = 'That phone number does not match the country code you chose.';
+        return;
+      }
+      btn.disabled = true; msg.textContent = 'Sending...';
+      coCall({ action: 'start_join', email: email, first_name: fn.value, last_name: ln.value, company_name: co.value, job_title: jt.value, phone_code: cc.value, phone: digits }).then(function (r) {
         btn.disabled = false;
-        if (r.ok && r.j && r.j.ok && r.j.pending) { coWaiting(); return; }
-        if (r.ok && r.j && r.j.ok) { checkCompany(); openCompany(); return; }
-        msg.textContent = (r.j && r.j.error) || 'Could not join. Try again.';
+        var j = r.j || {};
+        if (j.needs_details) { extra.hidden = false; msg.textContent = j.error || 'Fill in the details below.'; return; }
+        if (r.ok && j.ok && j.sent) { coAwaitingEmail(j.message); return; }
+        msg.textContent = j.error || 'Could not send the link. Try again.';
       });
     });
   }
@@ -1832,7 +2024,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       coCompanyInfo().then(function (c) { showLogo(c.logo); if (c.name) $('#co-title').textContent = c.name; });
       var finished = d.staff.filter(function (s) { return s.certificate; }).length;
       var active7 = d.staff.filter(function (s) { return s.last_activity && new Date(s.last_activity).getTime() > wk; }).length;
-      if (!n) { body.appendChild(oel('p', 'mini', 'No staff have joined yet. Share your join code with them.')); return; }
+      if (!n) { body.appendChild(oel('p', 'mini', 'No staff have joined yet. They can join with a work email, or ask to join and you approve them.')); return; }
 
       var hero = oel('div', 'co-hero');
       var dn = donut([['Done', d.completion_rate], ['Left', Math.max(0, 100 - d.completion_rate)]], d.completion_rate + '%', 'complete');
@@ -2111,6 +2303,30 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     });
   });
 
+  function showRegister() {
+    ['view-about', 'view-app', 'view-owner', 'view-company', 'view-auth'].forEach(function (id) { $('#' + id).hidden = true; });
+    $('#view-register').hidden = false; $('#reg-msg').textContent = ''; window.scrollTo(0, 0);
+  }
+  function hideRegister() { $('#view-register').hidden = true; showLogin(); window.scrollTo(0, 0); }
+  $('#regbtn').addEventListener('click', showRegister);
+  $('#reg-back').addEventListener('click', hideRegister);
+  $('#reg-send').addEventListener('click', function () {
+    var msg = $('#reg-msg');
+    if (!$('#reg-terms').checked) { msg.textContent = 'Tick the box to accept the terms first.'; return; }
+    msg.textContent = 'Sending...'; $('#reg-send').disabled = true;
+    fetch(SB.url + '/functions/v1/company-admin', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', apikey: SB.key },
+      body: JSON.stringify({ action: 'register_company', company_name: $('#reg-company').value, admin_name: $('#reg-name').value, admin_email: $('#reg-email').value, admin_phone: $('#reg-phone').value, terms: true })
+    }).then(function (r) { return r.json().catch(function () { return {}; }); }).then(function (j) {
+      $('#reg-send').disabled = false;
+      if (j && j.ok) {
+        msg.textContent = 'Thank you. Your request was sent. Zyrix will review it and email the admin.';
+        ['reg-company', 'reg-name', 'reg-email', 'reg-phone'].forEach(function (id) { $('#' + id).value = ''; });
+        $('#reg-terms').checked = false;
+      } else { msg.textContent = (j && j.error) || 'Could not send. Try again.'; }
+    }).catch(function () { $('#reg-send').disabled = false; msg.textContent = 'Could not reach the server. Check your internet.'; });
+  });
+
   $('#cobtn').addEventListener('click', openCompany);
 
   $('#ownbtn').addEventListener('click', function () { if (!OWN.is) return; $('#view-company').hidden = true; $('#view-app').hidden = true; $('#view-owner').hidden = false; window.scrollTo(0, 0); loadOwner(); });
@@ -2347,6 +2563,8 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     });
   }
   function enter(name) {
+    // An emailed join link was opened before logging in: finish it now.
+    if (pendingConfirmToken()) setTimeout(openCompany, 0);
     loadMyProgress();
     $('#err').textContent = ''; $('#f-pass').value = '';
     $('#who').textContent = name;
@@ -2978,13 +3196,21 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
   /* ---------- Zy, the guide robot ---------- */
   function robotSVG() {
     return '<svg class="rb" viewBox="0 0 80 90" aria-hidden="true">' +
-      '<line x1="40" y1="7" x2="40" y2="17" stroke="#7fd6ff" stroke-width="3"/><circle class="rb-ant" cx="40" cy="6" r="4.5" fill="#3ddc97"/>' +
+      '<line x1="40" y1="7" x2="40" y2="17" stroke="#7fd6ff" stroke-width="3" stroke-linecap="round"/>' +
+      '<circle class="rb-ant" cx="40" cy="6" r="4.5" fill="#3ddc97"/>' +
       '<rect x="3" y="31" width="8" height="14" rx="4" fill="#9db6c7"/><rect x="69" y="31" width="8" height="14" rx="4" fill="#9db6c7"/>' +
-      '<rect x="12" y="16" width="56" height="42" rx="14" fill="#dfeaf3"/><rect x="18" y="22" width="44" height="30" rx="10" fill="#0b1c2c"/>' +
-      '<g class="rb-eyes"><circle cx="31" cy="34" r="4.6" fill="#7fd6ff"/><circle cx="49" cy="34" r="4.6" fill="#7fd6ff"/></g>' +
+      '<rect x="12" y="16" width="56" height="42" rx="14" fill="#dfeaf3"/>' +
+      '<ellipse cx="30" cy="22.5" rx="12" ry="3.2" fill="#ffffff" opacity=".75"/>' +
+      '<rect x="18" y="22" width="44" height="30" rx="10" fill="#0b1c2c"/>' +
+      '<rect x="18" y="22" width="44" height="30" rx="10" fill="none" stroke="#7fd6ff" stroke-opacity=".35" stroke-width="1"/>' +
+      '<g class="rb-eyes"><circle cx="31" cy="34" r="7.5" fill="#7fd6ff" opacity=".18"/><circle cx="49" cy="34" r="7.5" fill="#7fd6ff" opacity=".18"/>' +
+      '<circle cx="31" cy="34" r="4.6" fill="#7fd6ff"/><circle cx="49" cy="34" r="4.6" fill="#7fd6ff"/>' +
+      '<circle cx="32.5" cy="32.5" r="1.4" fill="#ffffff"/><circle cx="50.5" cy="32.5" r="1.4" fill="#ffffff"/></g>' +
       '<rect class="rb-mouth" x="32" y="43" width="16" height="3" rx="1.5" fill="#7fd6ff"/>' +
       '<rect class="rb-arm l" x="10" y="62" width="9" height="19" rx="4.5" fill="#9db6c7"/><rect class="rb-arm r" x="61" y="62" width="9" height="19" rx="4.5" fill="#9db6c7"/>' +
-      '<rect x="22" y="60" width="36" height="25" rx="10" fill="#c6d8e6"/><circle class="rb-ant" cx="40" cy="72" r="4" fill="#3ddc97"/></svg>';
+      '<rect x="22" y="60" width="36" height="25" rx="10" fill="#c6d8e6"/>' +
+      '<rect x="22" y="60" width="36" height="25" rx="10" fill="none" stroke="#9db6c7" stroke-width="1"/>' +
+      '<circle cx="40" cy="72" r="6.5" fill="#3ddc97" opacity=".18"/><circle class="rb-ant" cx="40" cy="72" r="4" fill="#3ddc97"/></svg>';
   }
 
   var VP = { name: '', slow: false };
@@ -3801,7 +4027,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     }
     /* Conversation mode: the mic stays on. Zy answers when you pause, then listens again, until you tap the mic. */
     var CONV = { on: false, starting: false, tok: 0, stream: null, ctx: null, an: null, buf: null, rec: null, chunks: [], startAt: 0, lastVoice: 0, floor: 0.01, timer: null, sending: false };
-    var CONV_PAUSE = 10000, CONV_MAX = 60000;
+    var CONV_PAUSE = 2500, CONV_MAX = 60000;
     function convLevel() {
       CONV.an.getFloatTimeDomainData(CONV.buf);
       var s = 0; for (var i = 0; i < CONV.buf.length; i++) s += CONV.buf[i] * CONV.buf[i];
@@ -5513,7 +5739,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
   });
   /* ---------- staff request review: the admin opens the email link, which is this page with #review=TOKEN ---------- */
   function initReview() {
-    var m = /^#review=([a-f0-9]{64})$/.exec(location.hash || '');
+    var m = /[?&]review=([a-f0-9]{64})/.exec(location.search || '');
     if (!m) return;
     var token = m[1];
     var box = document.createElement('div');
